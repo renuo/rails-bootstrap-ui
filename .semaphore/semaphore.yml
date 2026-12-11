@@ -27,7 +27,7 @@ blocks:
             - source .semaphore/bin/cache_restore rails
             - bundle config set deployment 'true'
             - bundle config set path 'vendor/bundle'
-            - bundle install -j 4
+            - bundle install
             - nvm install
             - bin/yarn install --cache-folder ~/.cache/yarn
             - source .semaphore/bin/cache_store rails
@@ -48,7 +48,7 @@ blocks:
           - source .semaphore/bin/cache_restore rails
           - bundle config set deployment 'true'
           - bundle config set path 'vendor/bundle'
-          - bundle install -j 4
+          - bundle install
           - nvm install
           - bin/yarn install --cache-folder ~/.cache/yarn
       jobs:
@@ -84,7 +84,7 @@ blocks:
           - source .semaphore/bin/cache_restore rails
           - bundle config set deployment 'true'
           - bundle config set path 'vendor/bundle'
-          - bundle install -j 4
+          - bundle install
           - nvm install
           - bin/yarn install --cache-folder ~/.cache/yarn
 #          - sem-service start postgres
