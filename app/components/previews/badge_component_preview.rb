@@ -2,6 +2,7 @@
 
 class BadgeComponentPreview < Lookbook::Preview
   include LookbookHelper
+
   # Interactive playground for experimenting with different alert styles and states.
   # @param text "Badge text"
   # @param notification "Badge notification text"

@@ -12,13 +12,11 @@ Rails.application.config.lookbook.project_logo = Rails.root.join('app/assets/ima
 
 Rails.application.config.lookbook.default_preview_layout = 'application'
 
-Rails.application.config.lookbook.preview_paths = ['app/components/previews']
-
 def generate_asset_panel(panel_name, label, file_patterns)
   Lookbook.add_panel(panel_name, 'panels/assets', {
-                       label:,
-                       locals: ->(data) { find_assets(data, file_patterns) }
-                     })
+    label:,
+    locals: ->(data) { find_assets(data, file_patterns) }
+  })
 end
 
 def find_assets(data, file_patterns)
