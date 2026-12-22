@@ -7,3 +7,9 @@ inherit_gem:
 #   Exclude:
 #     - 'vendor/**/*'
 #     ... and add all the exclusions from the `config/base.yml`
+
+Style/StringLiterals:
+  EnforcedStyle: single_quotes
+
+Style/StringLiteralsInInterpolation:
+  EnforcedStyle: single_quotes

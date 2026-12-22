@@ -2,6 +2,7 @@
 
 class AccordionComponentPreview < Lookbook::Preview
   include LookbookHelper
+
   # Interactive playground for experimenting with different alert styles and states.
   # @param title "Accordion title"
   # @param body "Accordion body"

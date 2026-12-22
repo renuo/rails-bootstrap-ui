@@ -2,6 +2,7 @@
 
 class ButtonComponentPreview < Lookbook::Preview
   include LookbookHelper
+
   # Interactive playground for experimenting with different button styles and states.
   # @param title "Button title"
   # @param colour select :theme_choices

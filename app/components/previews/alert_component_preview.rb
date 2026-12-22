@@ -2,6 +2,7 @@
 
 class AlertComponentPreview < Lookbook::Preview
   include LookbookHelper
+
   # Interactive playground for experimenting with different alert styles and states.
   # @param title "Alert title"
   # @param colour select :theme_choices

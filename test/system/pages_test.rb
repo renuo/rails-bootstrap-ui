@@ -130,12 +130,12 @@ class PagesTest < ApplicationSystemTestCase
   test 'visit the modal default page' do
     visit_preview_page('modal/default')
 
-    assert_selector 'div.modal', visible: false
+    assert_selector 'div.modal', visible: :all
   end
 
   test 'visit the modal lazy load page' do
     visit_preview_page('modal/lazy_load')
 
-    assert_selector 'div.modal', visible: false
+    assert_selector 'div.modal', visible: :all
   end
 end
